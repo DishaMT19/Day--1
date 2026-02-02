@@ -1,4 +1,4 @@
-# DS AI Internship Project
+# Day 1  Internship Project
 
 This repository contains work completed as part of a Data Science & AI internship.
 The project demonstrates basic Python usage and follows standard Git/GitHub workflows.
